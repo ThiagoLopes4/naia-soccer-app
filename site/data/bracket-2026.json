@@ -1224,12 +1224,17 @@
       "site": 16,
       "date": null,
       "start": null,
-      "score": null,
+      "score": [
+        1,
+        3
+      ],
       "penalties": null,
-      "updated": null,
+      "updated": "2026-12-01T03:59:48.775516+00:00",
       "streamUrl": "https://naianetwork.com/",
       "scorers": [],
-      "gameTime": null
+      "gameTime": null,
+      "overtime": false,
+      "source": "NAIA national scoreboard"
     },
     "R5": {
       "id": "R5",
