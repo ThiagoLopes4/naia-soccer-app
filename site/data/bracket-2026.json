@@ -1280,12 +1280,17 @@
       "site": 16,
       "date": null,
       "start": null,
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "penalties": null,
-      "updated": null,
+      "updated": "2026-12-02T12:38:03.067841+00:00",
       "streamUrl": "https://naianetwork.com/",
       "scorers": [],
-      "gameTime": null
+      "gameTime": null,
+      "overtime": false,
+      "source": "NAIA national scoreboard"
     },
     "R3": {
       "id": "R3",
@@ -1297,12 +1302,17 @@
       "site": 16,
       "date": "2026-12-01",
       "start": null,
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "penalties": null,
-      "updated": null,
+      "updated": "2026-12-02T12:38:03.067867+00:00",
       "streamUrl": "https://naianetwork.com/",
       "scorers": [],
-      "gameTime": null
+      "gameTime": null,
+      "overtime": false,
+      "source": "NAIA national scoreboard"
     },
     "R6": {
       "id": "R6",
@@ -1314,12 +1324,17 @@
       "site": 16,
       "date": null,
       "start": null,
-      "score": null,
+      "score": [
+        2,
+        3
+      ],
       "penalties": null,
-      "updated": null,
+      "updated": "2026-12-02T12:38:03.067875+00:00",
       "streamUrl": "https://naianetwork.com/",
       "scorers": [],
-      "gameTime": null
+      "gameTime": null,
+      "overtime": false,
+      "source": "NAIA national scoreboard"
     },
     "Q1": {
       "id": "Q1",
